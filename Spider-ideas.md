@@ -1,7 +1,7 @@
 # Magazines
 
 * *[Lituanus](http://www.lituanus.org)* There is [an article list](http://www.lituanus.org/main.php?id=search-articles) by year.
-* *[Naše řeč](http://nase-rec.ujc.cas.cz)* There is [an article list](http://www.lituanus.org/main.php?id=search-articles http://nase-rec.ujc.cas.cz/archiv.php) by year.
+* *[Naše řeč](http://nase-rec.ujc.cas.cz)* There is [an article list](http://www.lituanus.org/main.php?id=search-articles) by year.
 
 # Art galleries
 
